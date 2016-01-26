@@ -1,0 +1,1 @@
+Aqui se estructura el modelo de la base de datos interna de la aplicacion de historial clinico
